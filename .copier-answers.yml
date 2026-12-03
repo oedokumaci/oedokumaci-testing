@@ -1,12 +1,12 @@
 # Changes here will be overwritten by Copier.
-_commit: 0.16.0-2-gb2a93b9
-_src_path: /home/runner/work/python-production-template-archive/python-production-template-archive
-author_email: oral.ersoy.dokumaci@gmail.com
+_commit: 4029ae0996249abd99fb88dc839b0fdcd84c6100
+_src_path: https://github.com/oedokumaci/python-production-template
+author_email: 13405528+oedokumaci@users.noreply.github.com
 author_fullname: Oral Ersoy Dokumaci
 author_username: oedokumaci
 copyright_date: '2026'
 copyright_holder: Oral Ersoy Dokumaci
-copyright_holder_email: oral.ersoy.dokumaci@gmail.com
+copyright_holder_email: 13405528+oedokumaci@users.noreply.github.com
 copyright_license: MIT
 include_notebooks: true
 project_description: Testing this great template
